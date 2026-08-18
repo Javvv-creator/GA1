@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?> <!-- declaracion xml-->
+<!-- Javier Top-->
+
+<libros>
+    <libro titulo = "Cien años de soledad" autor= "Gabriel Garcia Marquez" año="1967" /> <!-- libro 1-->
+    <libro titulo = "1984" autor= "Geroge Orwell" año = "1949" /> <!-- Libro 2-->
+    <libro titulo = "El gran Gatsby" autor = "F. Scoot Fitzgerald" año = "1925" /> <!-- Libro 3-->
+    <libro titulo = "La Odisea" autor = "Homero" año = "VIII a.C" /> <!-- Libro 4 -->
+    <libro titulo = "Romeo y Julieta" autor = "William Shakespeare" año = "1597" /> <!-- Libro 5-->
+    <libro titulo = "Las mil y una noches" autor = "Anónimo" año = "XVIII" /> <!-- Libro 6 -->
+    <libro titulo = "Don Quijote de la Mancha" autor = "Miguel de Cervantes" año = "1605" /> <!-- Libro 7-->
+    <libro titulo = "Orgullo y prejuicio" autor = "Jane Austen" año = "1813" /> <!-- Libro 8 -->
+    <libro titulo = "Frankenstein o el moderno Prometeo" autor = "Mary Shelley" año = "1818" /> <!-- Libro 9 -->
+    <libro titulo = "Los tres mosqueteros" autor = "Alexandre Dumas" año = "1844" /> <!-- Libro 10 -->
+    <libro titulo = "Cumbres borrascosas" autor = "Emily Bronte" año = "1847" /> <!-- Libro 11 -->
+    <libro titulo = "Jane Eyre" autor = "Charlotte Bronte" año = "1847" /> <!-- Libro 12 -->
+    <libro titulo = "Moby Dick" autor = "Herman Melville" año = "1851" /> <!-- Libro 13 -->
+</libros>

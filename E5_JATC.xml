@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?> <!-- declaracion xml-->
+<!-- Javier Top-->
+
+<empleados>
+    <empleado>
+        <!-- empleado 1 con nombre, apellido, departamento y su cargo-->
+        <nombre>Javier</nombre>
+        <apellido>Top</apellido>
+        <edad>17</edad>
+        <departamento>Sistemas</departamento>
+        <cargo>jefe de departamento</cargo>
+    </empleado>
+    <empleado>
+         <!-- empleado 2 con nombre, apellido, departamento y su cargo-->
+        <nombre>Karla</nombre>
+        <apellido>Patal</apellido>
+        <edad>17</edad>
+        <departamento>Marketing</departamento>
+        <cargo>jefe de departamento</cargo>
+    </empleado>
+    <empleado>
+         <!-- empleado 3 con nombre, apellido, departamento y su cargo-->
+        <nombre>mario</nombre>
+        <apellido>Boch</apellido>
+        <edad>17</edad>
+        <departamento>Finanzas</departamento>
+        <cargo>jefe de departamento</cargo>
+    </empleado>
+
+</empleados>

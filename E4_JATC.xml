@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?> <!-- declaracion xml-->
+<!-- Javier Top-->
+
+<catalogo>
+    <!-- Producto 1 -->
+    <producto>
+        <nombre>Smartphone XYZ</nombre>
+        <descripcion>Un Smartphone avanzado con excelentes caracteristicas</descripcion>
+        <precio>499.99</precio> <!-- Precio del producto-->
+        <caracteristicas>
+            <!-- Producto con 3 caracteristicas-->
+            <caracteristica nombre = "Pantalla">5.5 pulgadas</caracteristica> <!-- Pantalla -->
+            <caracteristica nombre = "Procesador">Snapdragon 855</caracteristica> <!-- Procesador--> 
+            <caracteristica nombre = "RAM">6GB</caracteristica> <!-- Memoria RAM-->
+        </caracteristicas>
+    </producto>
+    <!-- Producto 2 -->
+    <producto>
+        <nombre>Tablet ABC</nombre>
+        <descripcion>Una tablet versatil para el trabajo</descripcion>
+        <precio>299.99</precio> <!-- Precio del producto-->
+        <caracteristicas>
+            <!-- Producto con 3 caracteristicas-->
+            <caracteristica nombre = "Pantalla">10.1 pulgadas</caracteristica> <!-- Pantalla -->
+            <caracteristica nombre = "Procesador">Intel Core i5</caracteristica> <!-- Procesador--> 
+            <caracteristica nombre = "Memoria Intera">128GB</caracteristica> <!-- Memoria Interna -->
+        </caracteristicas>
+    </producto>
+    <!-- Producto 3 -->
+    <producto>
+        <nombre>Redmi Buds 6 Play</nombre>
+        <descripcion>Con hasta 36 horas de reproducción total al usar el estuche de carga</descripcion>
+        <precio>110</precio> <!-- Precio del producto-->
+        <caracteristicas>
+            <!-- Producto con 3 caracteristicas-->
+            <caracteristica nombre = "Bluetooth">5.4</caracteristica> <!-- Bluetooth -->
+            <caracteristica nombre = "Rango">10 metros</caracteristica> <!-- Rango--> 
+            <caracteristica nombre = "Puerto de carga">USB-C</caracteristica> <!-- Puerto de carga -->
+        </caracteristicas>
+    </producto>
+    <!-- Producto 4 -->
+    <producto>
+        <nombre>Dell LATITUDE 5400</nombre>
+        <descripcion>Rendimiento fluido para tus tareas diarias</descripcion>
+        <precio>3218.00</precio> <!-- Precio del producto-->
+        <caracteristicas>
+            <!-- Producto con 3 caracteristicas-->
+            <caracteristica nombre = "Modelo">Core i5</caracteristica> <!-- Modelo -->
+            <caracteristica nombre = "RAM">8GB</caracteristica> <!-- RAM--> 
+            <caracteristica nombre = "Memoria Interna">256GB</caracteristica> <!-- Memoria Interna -->
+        </caracteristicas>
+    </producto>
+    <!-- Producto 5 -->
+    <producto>
+        <nombre>Teclado Mecanico Redragon Kumara K552</nombre>
+        <descripcion>Teclado mecánico compacto TKL con retroiluminación LED roja y switches táctiles duraderos.</descripcion>
+        <precio>295.00</precio> <!-- Precio del producto-->
+        <caracteristicas>
+            <!-- Producto con 3 caracteristicas-->
+            <caracteristica nombre="Tipo de Switches">Mecanicos Dustproof Red</caracteristica> <!-- Switches-->
+            <caracteristica nombre="Formato">Tenkeyless (TKL)</caracteristica> <!-- Formato -->
+            <caracteristica nombre="Conexion">USB Chapado en Oro</caracteristica> <!-- Conexion -->
+        </caracteristicas>
+    </producto>
+
+    <!-- Producto 6 -->
+    <producto>
+        <nombre>Mouse Gaming Logitech G203 Lightsync</nombre>
+        <descripcion>Mouse optico para juegos con iluminación RGB Lightsync personalizada y sensor de alta precisión.</descripcion>
+        <precio>195.00</precio> <!-- Precio del producto-->
+        <caracteristicas>
+            <!-- Producto con 3 caracteristicas-->
+            <caracteristica nombre="Sensor">8,000 DPI ajustables</caracteristica> <!-- Sensor -->
+            <caracteristica nombre="Botones">6 botones programables</caracteristica> <!-- Botones -->
+            <caracteristica nombre="Iluminacion">RGB Lightsync</caracteristica> <!-- Iluminacion -->
+        </caracteristicas>
+    </producto>
+
+    <!-- Producto 7 -->
+    <producto>
+        <nombre>Router Inalambrico TP-Link Archer C6 AC1200</nombre>
+        <descripcion>Router de doble banda Gigabit para transmisión fluida de video en HD y juegos en línea.</descripcion>
+        <precio>325.00</precio> <!-- Precio del producto-->
+        <caracteristicas>
+            <!-- Producto con 3 caracteristicas-->
+            <caracteristica nombre="Velocidad WiFi">867 Mbps en 5GHz + 300 Mbps en 2.4GHz</caracteristica> <!-- Wifi-->
+            <caracteristica nombre="Antenas">4 Antenas externas de alto rendimiento</caracteristica> <!-- Antenas-->
+            <caracteristica nombre="Puertos">4 Puertos LAN Gigabit + 1 Puerto WAN Gigabit</caracteristica> <!-- Puertos -->
+        </caracteristicas>
+    </producto>
+
+    <!-- Producto 8 -->
+    <producto>
+        <nombre>Audifonos Bluetooth JBL Tune 510BT</nombre>
+        <descripcion>Audífonos inalambricos supraaurales con potente sonido JBL Pure Bass y batería de larga duración.</descripcion>
+        <precio>380.00</precio> <!-- Precio del producto-->
+        <caracteristicas>
+            <!-- Producto con 3 caracteristicas-->
+            <caracteristica nombre="Autonoma de Bateria">Hasta 40 horas</caracteristica> <!-- Bateria -->
+            <caracteristica nombre="Conectividad">Bluetooth 5.0</caracteristica> <!-- Conectividad -->
+            <caracteristica nombre="Carga Rapida">5 min de carga equivalen a 2 horas de uso</caracteristica> <!-- Carga raída-->
+        </caracteristicas>
+    </producto>
+
+    <!-- Producto 9 -->
+    <producto>
+        <nombre>Smartwatch Xiaomi Redmi Watch 3 Active</nombre>
+        <descripcion>Reloj inteligente con amplia pantalla LCD, llamadas por Bluetooth y más de 100 modos deportivos.</descripcion>
+        <precio>399.00</precio> <!-- Precio del producto-->
+        <caracteristicas>
+            <!-- Producto con 3 caracteristicas-->
+            <caracteristica nombre="Pantalla">1.83 pulgadas LCD</caracteristica> <!-- pantalla-->
+            <caracteristica nombre="Monitoreo de Salud">Sensor SpO2 y ritmo cardíaco 24/7</caracteristica> <!-- salud -->
+            <caracteristica nombre="Resistencia al Agua">5 ATM (hasta 50m)</caracteristica> <!-- resistencia al agua-->
+        </caracteristicas>
+    </producto>
+
+    <!-- Producto 10 -->
+    <producto>
+        <nombre>Camara de Seguridad TP-Link Tapo C200</nombre>
+        <descripcion>Camara Wi-Fi de seguridad para interiores con rotacion 360°, visión nocturna y audio bidireccional.</descripcion>
+        <precio>245.00</precio> <!-- Precio del producto-->
+        <caracteristicas>
+            <!-- Producto con 3 caracteristicas-->
+            <caracteristica nombre="Resolucion">Full HD 1080p</caracteristica> <!-- resolucion-->
+            <caracteristica nombre="Vision Nocturna">Infrarroja hasta 9 metros</caracteristica> <!-- vision nocturna-->
+            <caracteristica nombre="Movimiento">Panorámica 360° e inclinación 114°</caracteristica> <!-- movimiento-->
+        </caracteristicas>
+    </producto>
+
+    <!-- Producto 11 -->
+    <producto>
+        <nombre>Hub USB-C Ugreen 6 en 1 Multifunción</nombre>
+        <descripcion>Adaptador multipuerto USB-C de aluminio para expansión de puertos en laptops y tablets.</descripcion>
+        <precio>285.00</precio> <!-- Precio del producto-->
+        <caracteristicas>
+            <!-- Producto con 3 caracteristicas-->
+            <caracteristica nombre="Salida de Video">HDMI 4K @ 60Hz</caracteristica> <!-- salida de video -->
+            <caracteristica nombre="Lectores de Tarjeta">SD y Micro SD UHS-I</caracteristica> <!-- lector de tarjeta-->
+            <caracteristica nombre="Puertos USB">3 Puertos USB 3.0 de 5 Gbps</caracteristica> <!-- puertos -->
+        </caracteristicas>
+    </producto>
+
+    <!-- Producto 12 -->
+    <producto>
+        <nombre>Power Bank Anker 325 PowerCore 20000mAh</nombre>
+        <descripcion>Bateria portátil de gran capacidad para multiples cargas ultrarrápidas de smartphones y dispositivos.</descripcion>
+        <precio>340.00</precio> <!-- Precio del producto-->
+        <caracteristicas>
+            <!-- Producto con 3 caracteristicas-->
+            <caracteristica nombre="Capacidad">20,000 mAh</caracteristica>
+            <caracteristica nombre="Salidas">2 Puertos USB-A de alta velocidad</caracteristica>
+            <caracteristica nombre="Tecnología de Carga">PowerIQ y VoltageBoost</caracteristica>
+        </caracteristicas>
+    </producto>
+
+</catalogo>

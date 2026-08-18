@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?> <!-- declaracion xml-->
+<!-- Javier Top-->
+ 
+<libro id="026" autor= "Javier Top"
+    anio="2024" disponible="true">
+<libro>Introduccion a Amazon web</libro>
+<editorial>Editorial tech</editorial>
+</libro>
